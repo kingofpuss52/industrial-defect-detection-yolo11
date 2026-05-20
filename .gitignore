@@ -1,0 +1,17 @@
+# Abaikan folder dataset
+datasets/
+NEU-DET/
+
+# Abaikan folder cache YOLO11 dan Streamlit
+.streamlit/
+.ipynb_checkpoints/
+__pycache__/
+*.cache
+
+# Abaikan virtual environment jika kamu buat di dalam folder proyek
+env/
+venv/
+.env
+
+# Abaikan file .pt yang ukurannya terlalu besar (> 100MB)
+# *.pt
